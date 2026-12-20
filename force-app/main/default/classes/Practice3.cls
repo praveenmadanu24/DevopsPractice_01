@@ -16,3 +16,4 @@ public with sharing class DiscountCalculator {
     }
 }
 //Sample apex class to demonstrate the use of the DiscountCalculator class
+Modifying 1
