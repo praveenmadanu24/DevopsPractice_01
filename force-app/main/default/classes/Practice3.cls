@@ -18,3 +18,4 @@ public with sharing class DiscountCalculator {
 //Sample apex class to demonstrate the use of the DiscountCalculator class
 Modifying 1
 Cherry pick command
+Practicing Git commands on 21st December2026
