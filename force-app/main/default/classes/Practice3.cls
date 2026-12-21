@@ -15,6 +15,7 @@ public with sharing class DiscountCalculator {
             .setScale(2, RoundingMode.HALF_UP);
     }
 }
-//Sample apex class to demonstrate the use of the DiscountCalculator class
+/*Sample apex class to demonstrate the use of the DiscountCalculator class
 Modifying 1
 Cherry pick command
+Git Commands Practice*/
