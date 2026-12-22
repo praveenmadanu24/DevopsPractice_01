@@ -2,6 +2,4 @@ Today I am Practicing on Git Operations in visual studio for salesforce devops a
 Git cherry pick operation
 Making changes in text File
 practice session started at 7:00 am
-Cherry pick cp2
-Cherry Pick cp3
-Cherry Pick CP4
+After breakfast went to bedroom to take a Nap
