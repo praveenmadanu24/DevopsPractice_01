@@ -5,3 +5,5 @@ practice session started at 7:00 am
 After having breakfast started working in Kitchen
 After breakfast went to bedroom to take a Nap
 Practice going on still
+
+changing the text file to perform git commands
