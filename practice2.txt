@@ -4,8 +4,5 @@ Making changes in text File
 practice session started at 7:00 am
 After having breakfast started working in Kitchen
 After breakfast went to bedroom to take a Nap
+Currently I am practicing git revert command
 Practice going on still
-
-changing the text file to perform git commands
-
-making the third change
